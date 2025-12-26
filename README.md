@@ -1,77 +1,70 @@
-# Credit Card Fraud Detection using Machine Learning
+# Credit Card Fraud Detection using Logistic Regression
 
-Fraud detection is a crucial challenge in the digital payments industry. This project builds a machine learning model to identify fraudulent credit card transactions and minimize financial loss.  
-We use a real anonymized dataset containing credit card transactions and apply advanced ML techniques to detect fraud effectively.
-
----
-
-## 🚀 Project Objectives
-- Analyze transaction data and explore class imbalance
-- Preprocess and scale numerical features
-- Compare different ML classification models
-- Handle extreme data imbalance using SMOTE / undersampling
-- Evaluate model using precision, recall, F1-score, AUC-ROC
+This project focuses on detecting fraudulent credit card transactions using a Machine Learning model.  
+The dataset contains anonymized transaction features labeled as either **fraud** or **legitimate**.
 
 ---
 
-## 📊 Dataset Information
-- Source: Kaggle – Credit Card Fraud Detection Dataset (European cardholder transactions)
-- Total Transactions: 284,807  
-- Fraudulent Transactions: 492  
-- Class Distribution:
-  - **0 → Legitimate**
-  - **1 → Fraud**
-- Highly imbalanced dataset
-
-> All original features (`V1` to `V28`) are PCA-transformed for privacy.
+## ✨ Project Overview
+- Load and explore the dataset
+- Separate features (X) and target variable (Y)
+- Split data into training and testing sets
+- Train a **Logistic Regression** model
+- Evaluate the model using accuracy on both training and test data
 
 ---
 
-## 🧠 Machine Learning Models Used
-- Logistic Regression
-- Random Forest Classifier
-- XGBoost / Gradient Boosting
-- Decision Tree
-- SVM (optional)
-- Neural Network (optional)
+## 📊 Dataset Details
+- Source: creditcard.csv (Kaggle dataset)
+- Transactions: Legitimate vs Fraud
+- Highly imbalanced dataset  
+  > (Fraud cases are very rare compared to normal transactions)
 
 ---
 
-## 🛠️ Tech Stack
-| Component | Tools Used |
-|----------|------------|
-| Language | Python |
-| Libraries | Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn |
-| Imbalance Handling | SMOTE / Random Under Sampling |
-| Metrics | Confusion Matrix, ROC Curve, F1-Score |
+## 🧠 Model Used
+| Model | Purpose |
+|-------|---------|
+| Logistic Regression | Binary classification of transactions |
 
 ---
 
-## 📌 Workflow
-1. Import and explore dataset
-2. Data preprocessing & feature scaling
-3. Train-test splitting
-4. Apply sampling techniques
-5. Model training & comparison
-6. Evaluation and visualization
-7. Fraud prediction on unseen data
+## 📈 Evaluation Metric
+- Accuracy Score  
+  - Measures how well the model classifies legitimate vs fraudulent transactions
+  - Accuracy printed for:
+    - Training data
+    - Test data
 
 ---
 
-## 📈 Model Evaluation
-Key focus on:
-- **Recall (minimize false negatives)**  
-- **AUC-ROC score**
-
-> Because missing a fraud is more harmful than incorrectly flagging a valid transaction.
-
----
-
-## 📝 Results & Insights
-- Balanced sampling improves detection, but overfitting must be monitored
-- Ensemble models (Random Forest / XGBoost) show best performance
-- Fraud transactions are extremely rare — tuning threshold is important
+## 🛠️ Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-Learn
 
 ---
 
-## 📦 Project Structure
+## 📌 Code Structure (Notebook)
+
+
+---
+
+## 🔍 Findings
+- The model gives accuracy on both train and test data
+- Future improvement is needed because accuracy alone is not reliable for imbalanced fraud data
+
+---
+
+## 🚀 Future Enhancements
+- Apply sampling techniques (SMOTE, undersampling)
+- Use multiple ML models (Random Forest, XGBoost, SVM)
+- Use better evaluation metrics (Precision, Recall, F1-Score, ROC-AUC)
+- Add confusion matrix & visual analytics
+
+---
+
+## 👤 Author
+Gautam Das  
+
